@@ -34,3 +34,11 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
+  - name: Automated License Compliance Checker
+  # You may pin to the exact commit or the version.
+  # uses: soheilbr82/automated-license-check@c7c5a4c98b224655a04b343f8f97178bd08d0e93
+  uses: soheilbr82/automated-license-check@v1.0.0
+  with:
+    # Comma-separated list of allowed licenses (e.g., MIT, Apache-2.0, BSD-3-Clause).
+    allowed_licenses: # optional, default is MIT, Apache-2.0, BSD-3-Clause
+          
